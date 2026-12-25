@@ -5,6 +5,9 @@ name: java-saml CI with Maven
 
 on: [pull_request, workflow_dispatch]
 
+permissions:
+  contents: read
+
 jobs:
   test:
 
